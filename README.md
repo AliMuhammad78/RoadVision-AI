@@ -15,6 +15,17 @@ The project explores how existing computer vision models can be integrated into 
 
 **Developed by Muhammad Ali**
 
+## Project Demonstration
+
+RoadVision AI in action across four different road scenarios,
+demonstrating automated pothole detection, tracking and
+GPU-accelerated video processing.
+
+
+https://github.com/user-attachments/assets/494cae94-7c14-4efe-bba0-4278bfc8004a
+
+
+
 ## Key features
 
 - **Pothole detection:** Pretrained YOLOv8s with configurable confidence and inference settings.
