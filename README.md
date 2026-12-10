@@ -320,7 +320,7 @@ Potential extensions include dynamic road segmentation, improved association and
 - [Samdutse/pothole-yolov8](https://huggingface.co/Samdutse/pothole-yolov8) — pretrained pothole weights
 - [OpenCV](https://opencv.org/), [PyTorch](https://pytorch.org/), [FFmpeg](https://ffmpeg.org/), [FastAPI](https://fastapi.tiangolo.com/) and [React](https://react.dev/)
 
-Ultralytics is distributed under AGPL-3.0 with an alternative enterprise license. Review the [Ultralytics licensing terms](https://www.ultralytics.com/license), the pretrained model's applicable terms and footage permissions before publishing or redistributing this project. The repository's own license should be selected and added separately in compliance with upstream requirements. Third-party weights and footage are not bundled.
+ 
 
 ## Developer
 
