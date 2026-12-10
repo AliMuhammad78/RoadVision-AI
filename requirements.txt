@@ -1,0 +1,26 @@
+
+# RoadVision AI
+# Developed by Muhammad Ali
+# Python 3.11
+
+# ================= DEEP LEARNING =================
+
+torch==2.15.0
+torchvision==0.29.2
+
+# ================= COMPUTER VISION =================
+
+ultralytics==8.4.219
+sahi==0.14.2
+opencv-python==5.1.0.95
+numpy==2.4.6
+
+# ================= OBJECT TRACKING =================
+
+lap==0.5.14
+
+# ================= BACKEND =================
+
+fastapi==0.165.2
+uvicorn==0.55.0
+python-multipart==0.0.34
