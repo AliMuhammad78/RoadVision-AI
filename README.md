@@ -11,7 +11,7 @@
 
 RoadVision AI is a computer vision application that analyzes road footage, detects potholes, tracks estimated object identities across frames, and generates annotated videos, photographic evidence and structured inspection reports. It combines a pretrained YOLOv8s pothole detector with SAHI sliced inference and BoT-SORT tracking, without additional model fine-tuning.
 
-The project explores how existing computer vision models can be integrated into a practical, GPU-accelerated road inspection workflow with a professional web dashboard.
+The project explores how existing computer vision models can be integrated into a practical, GPU-accelerated road inspection workflow with a professional web dashboard. 
 
 **Developed by Muhammad Ali**
 
