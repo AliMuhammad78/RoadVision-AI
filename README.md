@@ -2,7 +2,7 @@
 
 **AI-powered road inspection, pothole detection, tracking and visual analytics.**
 
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white) 
 ![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?logo=pytorch&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-v8s-00B8D4)
 ![SAHI](https://img.shields.io/badge/SAHI-Sliced%20Inference-0891B2)
